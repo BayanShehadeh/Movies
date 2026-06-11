@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "The Dark Knight",
+    "genre": "action",
+    "year": 2008,
+    "rating": 9,
+    "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+    "watched": true,
+    "image": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Oppenheimer",
+    "genre": "drama",
+    "year": 2023,
+    "rating": 8.6,
+    "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb.",
+    "watched": true,
+    "image": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "genre": "sci-fi",
+    "year": 2014,
+    "rating": 8.7,
+    "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "watched": false,
+    "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "id": 1781173478562,
+    "title": "Harry Potter",
+    "genre": "drama",
+    "year": 2011,
+    "rating": 6,
+    "description": "In the final part of the series, the ultimate battle between Harry Potter and Lord Voldemort takes place at Hogwarts Castle, where Harry must sacrifice everything to destroy the Horcruxes and save the wizarding world.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/5b/93/18/5b93184b74a483c1efe6466e3c9a9fbf.jpg"
+  },
+  {
+    "id": 1781173559818,
+    "title": "Cruella",
+    "genre": "drama",
+    "year": 2011,
+    "rating": 10,
+    "description": "In the city of London during the 1970s amidst the punk rock music revolution, the film follows the story of the ambitious and talented fashion designer \"Estella,\" who gradually transforms into the iconic and villainous \"Cruella de Vil\" with her unique style in the world of fashion and revenge.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/8e/24/da/8e24da8bedae56ab45d0a96a69fd863c.jpg"
+  },
+  {
+    "id": 1781173721929,
+    "title": "Batman",
+    "genre": "action",
+    "year": 2008,
+    "rating": 9,
+    "description": "The story revolves around the superhero \"Batman,\" who faces new challenges in the city of \"Gotham,\" where he must confront the chaos unleashed by \"The Joker\" and test his moral limits and physical strength as the city's protector",
+    "watched": false,
+    "image": "https://i.pinimg.com/736x/8d/e6/1d/8de61d84f7aa4b8acc457da7eac4d170.jpg"
+  },
+  {
+    "id": 1781173852639,
+    "title": "Wednesday",
+    "genre": "drama",
+    "year": 2022,
+    "rating": 6,
+    "description": "The series revolves around \"Wednesday Addams\" during her years at Nevermore Academy, where she tries to master her emerging psychic abilities, thwart a brutal killing spree that is terrorizing the town, and solve the mystery of a murder that involved her parents 25 years ago.",
+    "watched": false,
+    "image": "https://i.pinimg.com/1200x/44/8a/1a/448a1a7e20ccf078f775dd0f7e5a4f91.jpg"
+  },
+  {
+    "id": 1781173916935,
+    "title": "Wednesday Season 2",
+    "genre": "drama",
+    "year": 2025,
+    "rating": 6,
+    "description": "The return of Wednesday Addams in a new and mysterious adventure at Nevermore Academy, where she faces new challenges and darker mysteries following the events of the first season.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/15/fd/da/15fdda12927fec141a73392fcea494f4.jpg"
+  },
+  {
+    "id": 1781174748855,
+    "title": "MALEFICENT",
+    "genre": "action",
+    "year": 2014,
+    "rating": 7,
+    "description": "A beautiful, pure-hearted young woman, Maleficent, turns stone-cold after a tragic betrayal. Driven by revenge and a fierce desire to protect her moors, she places an irreversible curse upon the king's newborn infant, Aurora",
+    "watched": false,
+    "image": "https://i.pinimg.com/736x/72/cf/3b/72cf3be4d125ae8fbfda510d98f6fcca.jpg"
+  },
+  {
+    "id": 1781174989345,
+    "title": "MR.ROBOT",
+    "genre": "sci-fi",
+    "year": 2015,
+    "rating": 8.5,
+    "description": "Elliot, a brilliant but highly unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global dominance when he is recruited by an underground anarchist hacktivist group",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/76/5a/af/765aaf3c072c02e9c73171c9dfda757b.jpg"
+  },
+  {
+    "id": 1781175842149,
+    "title": "JOKER",
+    "genre": "action",
+    "year": 2019,
+    "rating": 8.4,
+    "description": "In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral of revolution and bloody crime, bringing him face-to-face with his alter-ego: the Joker",
+    "watched": true,
+    "image": "https://i.pinimg.com/1200x/28/bd/4a/28bd4a1ade748769a5e6acd3cfc16a7d.jpg"
+  },
+  {
+    "id": 1781176262144,
+    "title": "WALLE 2",
+    "genre": "sci-fi",
+    "year": 2026,
+    "rating": 6,
+    "description": "Years after returning to Earth, WALL-E and EVE embark on a new mission to protect the reviving green nature of the planet, facing new challenges to ensure a greener tomorrow for humanity",
+    "watched": false,
+    "image": "https://i.pinimg.com/736x/ac/9e/f0/ac9ef0318fbca834f24684da96f21a4f.jpg"
+  }
+]

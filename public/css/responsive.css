@@ -293,7 +293,7 @@
         gap: 24px;
     }
     .movies-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
         gap: 16px;
         min-width: 0;
     }
@@ -320,7 +320,7 @@
         margin-bottom: 18px;
     }
     .movies-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
         gap: 14px;
     }
     .movies-header h2 {
@@ -389,7 +389,7 @@
         order: 2;
     }
     .movies-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
         gap: 14px;
     }
     .movies-header {
@@ -451,7 +451,7 @@
         font-size: 1.1rem;
     }
     .movies-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
         gap: 10px;
     }
     .movie-card {
