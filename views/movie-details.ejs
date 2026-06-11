@@ -1,0 +1,78 @@
+<%- include('partials/header', { title: 'Movie Details' }) %>
+<%- include('partials/navbar', { page: 'movies' }) %>
+
+    <!-- Movie Details -->
+    <section class="movie-details-page">
+        <div class="movie-details-container">
+            <div class="movie-poster">
+                <img
+                    id="movieImage"
+                    src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+                    alt="Oppenheimer Poster"
+                >
+            </div>
+            <div class="movie-details-content">
+                <div class="movie-top-info">
+                    <h1 class="movie-title" id="movieTitle"> Oppenheimer </h1>
+                    <div class="movie-meta">
+                        <span class="movie-year" id="movieYear">
+                            2023
+                        </span>
+                        <span class="dot"></span>
+                        <span class="movie-genre" id="movieGenre">
+                            Biography, Drama, History
+                        </span>
+                        <span class="dot"></span>
+                        <span class="movie-rating" id="movieRating">
+                            ⭐⭐⭐ 8.6/10
+                        </span>
+                    </div>
+                </div>
+
+                <div class="movie-extra-info">
+                    <div class="info-row">
+                        <span class="info-label">Status</span>
+                        <span class="info-value watched-text" id="movieStatusText">
+                            Watched
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="movie-actions">
+                    <a href="#" class="btn btn-edit" id="editMovieBtn">Edit Movie</a>
+                    <button class="btn btn-status" id="toggleStatusBtn">Mark as Not Watched</button>
+                    <button class="btn btn-delete" id="deleteBtn">Delete Movie</button>
+                </div>
+
+                <div class="description-box">
+                    <h3>Description</h3>
+                    <p class="movie-description" id="movieDescription">
+                        A dramatization of the life story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delete Confirmation Modal -->
+    <div class="modal-overlay" id="deleteModal">
+        <div class="modal-box">
+            <div class="modal-icon modal-icon-danger">
+                <i class="ri-delete-bin-line"></i>
+            </div>
+            <h3 class="modal-title">Delete Movie?</h3>
+            <p class="modal-message">This action cannot be undone. The movie will be permanently deleted.</p>
+            <div class="modal-actions">
+                <button class="hero-btn delete-btn modal-done-btn" id="confirmDeleteBtn">
+                    <i class="ri-delete-bin-line"></i>
+                    Yes, Delete
+                </button>
+                <button class="hero-btn secondary-btn modal-done-btn" id="cancelDeleteBtn">
+                    Cancel
+                </button>
+            </div>
+        </div>
+    </div>
+
+<%- include('partials/footer') %>

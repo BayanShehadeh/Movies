@@ -1,0 +1,151 @@
+<%- include('partials/header', { title: 'Add Movie' }) %>
+<%- include('partials/navbar', { page: 'movies' }) %>
+
+    <!-- Add Movie Section -->
+    <section class="form-section container">
+        <div class="form-page-header">
+            <i class="ri-film-line"></i>
+            <h1>Add New Movie</h1>
+        </div>
+        <!-- Form Card -->
+        <div class="form-card">
+            <form class="movie-form" id="addMovieForm">
+                <!-- Row 1 : Title | Status -->
+                <div class="form-row">
+                    <!-- Title -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            Title <span class="required">*</span>
+                        </label>
+                        <input
+                            type="text"
+                            class="form-input"
+                            id="title"
+                            name="title"
+                            placeholder="Enter movie title"
+                        >
+                        <span class="form-error" id="titleError"></span>
+                    </div>
+                    <!-- Status -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            Status <span class="required">*</span>
+                        </label>
+                        <div class="select-wrapper">
+                            <select class="form-input form-select" id="status" name="status">
+                                <option value="not-watched">Not Watched</option>
+                                <option value="watched">Watched</option>
+                            </select>
+                            <i class="ri-arrow-down-s-line select-arrow"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Row 2 : Genre | Poster URL -->
+                <div class="form-row">
+                    <!-- Genre -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            Genre <span class="required">*</span>
+                        </label>
+                        <div class="select-wrapper">
+                            <select class="form-input form-select" id="genre" name="genre">
+                                <option value="" disabled selected>Select genre</option>
+                                <option value="drama">Drama</option>
+                                <option value="action">Action</option>
+                                <option value="sci-fi">Sci-Fi</option>
+                            </select>
+                            <i class="ri-arrow-down-s-line select-arrow"></i>
+                        </div>
+                        <span class="form-error" id="genreError"></span>
+                    </div>
+                    <!-- Poster URL -->
+                    <div class="form-group">
+                        <label class="form-label">Poster URL</label>
+                        <input
+                            type="url"
+                            class="form-input"
+                            id="posterUrl"
+                            name="posterUrl"
+                            placeholder="https://example.com/poster.jpg"
+                        >
+                    </div>
+                </div>
+                <!-- Row 3 : Year | Description -->
+                <div class="form-row">
+                    <!-- Year -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            Year <span class="required">*</span>
+                        </label>
+                        <input
+                            type="number"
+                            class="form-input"
+                            id="year"
+                            name="year"
+                            placeholder="Enter year"
+                            min="1900"
+                            max="2099"
+                        >
+                        <span class="form-error" id="yearError"></span>
+                    </div>
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label class="form-label">
+                            Description <span class="required">*</span>
+                        </label>
+                        <textarea
+                            class="form-input form-textarea"
+                            id="description"
+                            name="description"
+                            placeholder="Enter movie description..."
+                            maxlength="300"
+                        ></textarea>
+                        <div class="textarea-footer">
+                            <span class="form-error" id="descriptionError"></span>
+                            <span class="char-counter" id="charCounter">0 / 300</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Row 4 : Rating -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">
+                            Rating (0 - 10) <span class="required">*</span>
+                        </label>
+                        <div class="rating-input-wrapper">
+                            <input
+                                type="number"
+                                class="form-input"
+                                id="rating"
+                                name="rating"
+                                placeholder="Enter rating"
+                                min="0"
+                                max="10"
+                                step="0.1"
+                            >
+                            <div class="star-icons" id="starIcons">
+                                <i class="ri-star-line star-icon" data-value="1"></i>
+                                <i class="ri-star-line star-icon" data-value="2"></i>
+                                <i class="ri-star-line star-icon" data-value="3"></i>
+                                <i class="ri-star-line star-icon" data-value="4"></i>
+                                <i class="ri-star-line star-icon" data-value="5"></i>
+                            </div>
+                        </div>
+                        <span class="form-error" id="ratingError"></span>
+                    </div>
+                </div>
+                <!-- Buttons -->
+                <div class="form-actions">
+                    <button type="submit" class="hero-btn primary-btn">
+                        <i class="ri-add-circle-line"></i>
+                        Add Movie
+                    </button>
+                    <a href="/movies" class="hero-btn secondary-btn">
+                        Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+<%- include('partials/footer') %>

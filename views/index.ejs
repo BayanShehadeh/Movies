@@ -1,0 +1,35 @@
+<%- include('partials/header', { title: 'Movie Watchlist - ASAS' }) %>
+<%- include('partials/navbar', { page: 'home' }) %>
+
+    <!-- Hero -->
+    <section class="hero container">
+        <!-- Left -->
+        <div class="hero-content">
+            <span class="hero-badge">
+                🎬 Movie Platform
+            </span>
+            <h1>
+                Discover Movies <br>
+                You'll Love to Watch
+            </h1>
+            <p>
+                Organize your favorite movies, explore trending films,
+                and build your personal watchlist experience.
+            </p>
+            <!-- Buttons -->
+            <div class="hero-buttons">
+                <a href="/movies" class="hero-btn primary-btn">
+                    Explore Movies
+                </a>
+                <a href="/add-movie" class="hero-btn secondary-btn">
+                    Add Movie
+                </a>
+            </div>
+        </div>
+        <!-- Right -->
+        <div class="hero-image">
+            <img src="/images/img_hero.png" alt="Hero Image">
+        </div>
+    </section>
+
+<%- include('partials/footer') %>

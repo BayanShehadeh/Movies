@@ -1,0 +1,70 @@
+<%- include('partials/header', { title: 'Movies' }) %>
+<%- include('partials/navbar', { page: 'movies' }) %>
+
+    <!--  sidebar (filters) -->
+    <section class="movies-section container">
+        <aside class="movies-sidebar">
+            <!-- Sidebar heading -->
+            <h2 class="sidebar-title">Filters</h2>
+            <!-- ── Search Filter ──── -->
+            <div class="filter-group">
+                <label class="filter-label">Search</label>
+                <div class="sidebar-search">
+                    <i class="ri-search-line"></i>
+                    <input type="text" id="searchInput" placeholder="Search by title...">
+                </div>
+            </div>
+            <!-- ── Genre Filter ──── -->
+            <div class="filter-group">
+                <label class="filter-label">Genre</label>
+                <div class="sidebar-select-wrapper">
+                    <select class="sidebar-select" id="genreFilter" aria-label="Filter by genre">
+                        <option value="">All Genres</option>
+                        <option value="drama">Drama</option>
+                        <option value="action">Action</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                    </select>
+                    <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+                </div>
+            </div>
+            <!-- ── Status Filter ──── -->
+            <div class="filter-group">
+                <label class="filter-label">Status</label>
+                <div class="sidebar-select-wrapper">
+                    <select class="sidebar-select" id="statusFilter" aria-label="Filter by status">
+                        <option value="">All Status</option>
+                        <option value="watched">Watched</option>
+                        <option value="not-watched">Not Watched</option>
+                    </select>
+                    <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+                </div>
+            </div>
+            <!-- ── Sort By Filter ──── -->
+            <div class="filter-group">
+                <label class="filter-label">Sort By</label>
+                <div class="sidebar-select-wrapper">
+                    <select class="sidebar-select" id="sortFilter" aria-label="Sort movies">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                    </select>
+                    <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+                </div>
+            </div>
+            <!-- ── Clear All Filters button ──── -->
+            <button class="clear-filters-btn" id="clearFiltersBtn">Clear Filters</button>
+        </aside>
+        <!-- MAIN CONTENT -->
+        <div class="movies-main">
+            <!-- Header -->
+            <div class="movies-header">
+                <h2>All Movies</h2>
+                <p id="moviesStatus"></p>
+            </div>
+            <!-- MOVIES GRID -->
+            <div class="movies-grid" id="moviesGrid">
+            </div>
+        </div>
+        <!-- /movies-main -->
+    </section>
+
+<%- include('partials/footer') %>

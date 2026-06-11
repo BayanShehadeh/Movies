@@ -1,0 +1,25 @@
+<header class="header">
+    <nav class="navbar container">
+        <!-- Logo -->
+        <div class="logo">
+            <i class="ri-movie-2-fill"></i>
+            <span>Movie Watchlist - ASAS</span>
+        </div>
+        <!-- Nav Links -->
+        <ul class="nav-links">
+            <li><a href="/" class="<%= page === 'home' ? 'nav-active' : '' %>">Home</a></li>
+            <li><a href="/movies" class="<%= page === 'movies' ? 'nav-active' : '' %>">Movies</a></li>
+            <li><a href="/about" class="<%= page === 'about' ? 'nav-active' : '' %>">About</a></li>
+        </ul>
+        <!-- Right -->
+        <div class="nav-right">
+            <div class="search-box">
+                <i class="ri-search-line"></i>
+                <input type="text" placeholder="Search movies...">
+            </div>
+            <button class="theme-btn" title="Toggle Theme">
+                <i class="ri-moon-fill"></i>
+            </button>
+        </div>
+    </nav>
+</header>
