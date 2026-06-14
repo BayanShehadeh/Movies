@@ -1,18 +1,30 @@
 <%- include('partials/header', { title: 'Add Movie' }) %>
 <%- include('partials/navbar', { page: 'movies' }) %>
 
+<%
+const f = typeof form !== 'undefined' ? form : {};
+const errs = typeof errors !== 'undefined' ? errors : {};
+%>
+
     <!-- Add Movie Section -->
     <section class="form-section container">
         <div class="form-page-header">
             <i class="ri-film-line"></i>
             <h1>Add New Movie</h1>
         </div>
+
+        <% if (formAlert) { %>
+        <div class="form-alert form-alert-error" role="alert">
+            <i class="ri-error-warning-line"></i>
+            <span><%= formAlert %></span>
+        </div>
+        <% } %>
+
         <!-- Form Card -->
         <div class="form-card">
-            <form class="movie-form" id="addMovieForm">
+            <form class="movie-form" id="addMovieForm" action="/add-movie" method="POST">
                 <!-- Row 1 : Title | Status -->
                 <div class="form-row">
-                    <!-- Title -->
                     <div class="form-group">
                         <label class="form-label">
                             Title <span class="required">*</span>
@@ -23,18 +35,18 @@
                             id="title"
                             name="title"
                             placeholder="Enter movie title"
+                            value="<%= f.title || '' %>"
                         >
-                        <span class="form-error" id="titleError"></span>
+                        <span class="form-error" id="titleError"><%= errs.title || '' %></span>
                     </div>
-                    <!-- Status -->
                     <div class="form-group">
                         <label class="form-label">
                             Status <span class="required">*</span>
                         </label>
                         <div class="select-wrapper">
                             <select class="form-input form-select" id="status" name="status">
-                                <option value="not-watched">Not Watched</option>
-                                <option value="watched">Watched</option>
+                                <option value="not-watched" <%= f.status !== 'watched' ? 'selected' : '' %>>Not Watched</option>
+                                <option value="watched" <%= f.status === 'watched' ? 'selected' : '' %>>Watched</option>
                             </select>
                             <i class="ri-arrow-down-s-line select-arrow"></i>
                         </div>
@@ -42,37 +54,35 @@
                 </div>
                 <!-- Row 2 : Genre | Poster URL -->
                 <div class="form-row">
-                    <!-- Genre -->
                     <div class="form-group">
                         <label class="form-label">
                             Genre <span class="required">*</span>
                         </label>
                         <div class="select-wrapper">
                             <select class="form-input form-select" id="genre" name="genre">
-                                <option value="" disabled selected>Select genre</option>
-                                <option value="drama">Drama</option>
-                                <option value="action">Action</option>
-                                <option value="sci-fi">Sci-Fi</option>
+                                <option value="" <%= !f.genre ? 'selected' : '' %>>Select genre</option>
+                                <option value="drama" <%= f.genre === 'drama' ? 'selected' : '' %>>Drama</option>
+                                <option value="action" <%= f.genre === 'action' ? 'selected' : '' %>>Action</option>
+                                <option value="sci-fi" <%= f.genre === 'sci-fi' ? 'selected' : '' %>>Sci-Fi</option>
                             </select>
                             <i class="ri-arrow-down-s-line select-arrow"></i>
                         </div>
-                        <span class="form-error" id="genreError"></span>
+                        <span class="form-error" id="genreError"><%= errs.genre || '' %></span>
                     </div>
-                    <!-- Poster URL -->
                     <div class="form-group">
                         <label class="form-label">Poster URL</label>
                         <input
-                            type="url"
+                            type="text"
                             class="form-input"
                             id="posterUrl"
                             name="posterUrl"
                             placeholder="https://example.com/poster.jpg"
+                            value="<%= f.posterUrl || '' %>"
                         >
                     </div>
                 </div>
                 <!-- Row 3 : Year | Description -->
                 <div class="form-row">
-                    <!-- Year -->
                     <div class="form-group">
                         <label class="form-label">
                             Year <span class="required">*</span>
@@ -83,12 +93,10 @@
                             id="year"
                             name="year"
                             placeholder="Enter year"
-                            min="1900"
-                            max="2099"
+                            value="<%= f.year || '' %>"
                         >
-                        <span class="form-error" id="yearError"></span>
+                        <span class="form-error" id="yearError"><%= errs.year || '' %></span>
                     </div>
-                    <!-- Description -->
                     <div class="form-group">
                         <label class="form-label">
                             Description <span class="required">*</span>
@@ -99,10 +107,10 @@
                             name="description"
                             placeholder="Enter movie description..."
                             maxlength="300"
-                        ></textarea>
+                        ><%= f.description || '' %></textarea>
                         <div class="textarea-footer">
-                            <span class="form-error" id="descriptionError"></span>
-                            <span class="char-counter" id="charCounter">0 / 300</span>
+                            <span class="form-error" id="descriptionError"><%= errs.description || '' %></span>
+                            <span class="char-counter" id="charCounter"><%= (f.description || '').length %> / 300</span>
                         </div>
                     </div>
                 </div>
@@ -119,9 +127,8 @@
                                 id="rating"
                                 name="rating"
                                 placeholder="Enter rating"
-                                min="0"
-                                max="10"
                                 step="0.1"
+                                value="<%= f.rating !== undefined && f.rating !== '' ? f.rating : '' %>"
                             >
                             <div class="star-icons" id="starIcons">
                                 <i class="ri-star-line star-icon" data-value="1"></i>
@@ -131,7 +138,7 @@
                                 <i class="ri-star-line star-icon" data-value="5"></i>
                             </div>
                         </div>
-                        <span class="form-error" id="ratingError"></span>
+                        <span class="form-error" id="ratingError"><%= errs.rating || '' %></span>
                     </div>
                 </div>
                 <!-- Buttons -->

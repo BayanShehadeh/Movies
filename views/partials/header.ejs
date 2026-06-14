@@ -15,3 +15,25 @@
     <link rel="stylesheet" href="/css/responsive.css">
 </head>
 <body>
+
+    <div class="flash-container">
+    <% if (success && success.length > 0) { %>
+        <% success.forEach(function(msg) { %>
+        <div class="flash-alert flash-success" role="alert">
+            <i class="ri-checkbox-circle-line"></i>
+            <span><%= msg %></span>
+            <button type="button" class="flash-close" aria-label="Dismiss alert">&times;</button>
+        </div>
+        <% }); %>
+    <% } %>
+
+    <% if (error && error.length > 0) { %>
+        <% error.forEach(function(msg) { %>
+        <div class="flash-alert flash-error" role="alert">
+            <i class="ri-error-warning-line"></i>
+            <span><%= msg %></span>
+            <button type="button" class="flash-close" aria-label="Dismiss alert">&times;</button>
+        </div>
+        <% }); %>
+    <% } %>
+    </div>

@@ -1,70 +1,153 @@
 <%- include('partials/header', { title: 'Movies' }) %>
 <%- include('partials/navbar', { page: 'movies' }) %>
 
+<%
+function moviesPageUrl(pageNum) {
+    const params = [];
+    if (search) params.push('search=' + encodeURIComponent(search));
+    if (genre) params.push('genre=' + encodeURIComponent(genre));
+    if (status) params.push('status=' + encodeURIComponent(status));
+    if (sort && sort !== 'newest') params.push('sort=' + encodeURIComponent(sort));
+    if (pageNum > 1) params.push('page=' + pageNum);
+    return params.length ? '/movies?' + params.join('&') : '/movies';
+}
+%>
+
     <!--  sidebar (filters) -->
     <section class="movies-section container">
         <aside class="movies-sidebar">
-            <!-- Sidebar heading -->
             <h2 class="sidebar-title">Filters</h2>
-            <!-- ── Search Filter ──── -->
-            <div class="filter-group">
-                <label class="filter-label">Search</label>
-                <div class="sidebar-search">
-                    <i class="ri-search-line"></i>
-                    <input type="text" id="searchInput" placeholder="Search by title...">
+
+            <form action="/movies" method="GET" id="moviesFilterForm">
+                <!-- ── Search Filter ──── -->
+                <div class="filter-group">
+                    <label class="filter-label" for="searchInput">Search</label>
+                    <div class="sidebar-search">
+                        <i class="ri-search-line"></i>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            name="search"
+                            placeholder="Search by title..."
+                            value="<%= search %>"
+                        >
+                    </div>
                 </div>
-            </div>
-            <!-- ── Genre Filter ──── -->
-            <div class="filter-group">
-                <label class="filter-label">Genre</label>
-                <div class="sidebar-select-wrapper">
-                    <select class="sidebar-select" id="genreFilter" aria-label="Filter by genre">
-                        <option value="">All Genres</option>
-                        <option value="drama">Drama</option>
-                        <option value="action">Action</option>
-                        <option value="sci-fi">Sci-Fi</option>
-                    </select>
-                    <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+
+                <!-- ── Genre Filter ──── -->
+                <div class="filter-group">
+                    <label class="filter-label" for="genreFilter">Genre</label>
+                    <div class="sidebar-select-wrapper">
+                        <select
+                            class="sidebar-select"
+                            id="genreFilter"
+                            name="genre"
+                            aria-label="Filter by genre"
+                            onchange="this.form.submit()"
+                        >
+                            <option value="" <%= genre === '' ? 'selected' : '' %>>All Genres</option>
+                            <option value="drama" <%= genre === 'drama' ? 'selected' : '' %>>Drama</option>
+                            <option value="action" <%= genre === 'action' ? 'selected' : '' %>>Action</option>
+                            <option value="sci-fi" <%= genre === 'sci-fi' ? 'selected' : '' %>>Sci-Fi</option>
+                        </select>
+                        <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+                    </div>
                 </div>
-            </div>
-            <!-- ── Status Filter ──── -->
-            <div class="filter-group">
-                <label class="filter-label">Status</label>
-                <div class="sidebar-select-wrapper">
-                    <select class="sidebar-select" id="statusFilter" aria-label="Filter by status">
-                        <option value="">All Status</option>
-                        <option value="watched">Watched</option>
-                        <option value="not-watched">Not Watched</option>
-                    </select>
-                    <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+
+                <!-- ── Status Filter ──── -->
+                <div class="filter-group">
+                    <label class="filter-label" for="statusFilter">Status</label>
+                    <div class="sidebar-select-wrapper">
+                        <select
+                            class="sidebar-select"
+                            id="statusFilter"
+                            name="status"
+                            aria-label="Filter by status"
+                            onchange="this.form.submit()"
+                        >
+                            <option value="" <%= status === '' ? 'selected' : '' %>>All Status</option>
+                            <option value="watched" <%= status === 'watched' ? 'selected' : '' %>>Watched</option>
+                            <option value="not-watched" <%= status === 'not-watched' ? 'selected' : '' %>>Not Watched</option>
+                        </select>
+                        <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+                    </div>
                 </div>
-            </div>
-            <!-- ── Sort By Filter ──── -->
-            <div class="filter-group">
-                <label class="filter-label">Sort By</label>
-                <div class="sidebar-select-wrapper">
-                    <select class="sidebar-select" id="sortFilter" aria-label="Sort movies">
-                        <option value="newest">Newest First</option>
-                        <option value="oldest">Oldest First</option>
-                    </select>
-                    <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+
+                <!-- ── Sort By Filter ──── -->
+                <div class="filter-group">
+                    <label class="filter-label" for="sortFilter">Sort By</label>
+                    <div class="sidebar-select-wrapper">
+                        <select
+                            class="sidebar-select"
+                            id="sortFilter"
+                            name="sort"
+                            aria-label="Sort movies"
+                            onchange="this.form.submit()"
+                        >
+                            <option value="newest" <%= sort === 'newest' ? 'selected' : '' %>>Newest First</option>
+                            <option value="oldest" <%= sort === 'oldest' ? 'selected' : '' %>>Oldest First</option>
+                        </select>
+                        <i class="ri-arrow-down-s-line sidebar-select-arrow"></i>
+                    </div>
                 </div>
-            </div>
-            <!-- ── Clear All Filters button ──── -->
-            <button class="clear-filters-btn" id="clearFiltersBtn">Clear Filters</button>
+
+                <button type="submit" class="clear-filters-btn">Apply Filters</button>
+            </form>
+
+            <button type="button" class="clear-filters-btn" id="clearFiltersBtn">Clear Filters</button>
         </aside>
+
         <!-- MAIN CONTENT -->
         <div class="movies-main">
-            <!-- Header -->
             <div class="movies-header">
                 <h2>All Movies</h2>
-                <p id="moviesStatus"></p>
+                <p class="movies-count">
+                    <% if (totalMovies === 0) { %>
+                        No movies found
+                    <% } else { %>
+                        <%= totalMovies %> movies • <%= watchedCount %> watched
+                    <% } %>
+                </p>
             </div>
-            <!-- MOVIES GRID -->
-            <div class="movies-grid" id="moviesGrid">
+
+            <div class="movies-grid">
+                <% if (movies.length === 0) { %>
+                    <p class="movies-empty">No movies match your filters.</p>
+                <% } else { %>
+                    <% movies.forEach(movie => { %>
+                    <a href="/movies/<%= movie.id %>" style="text-decoration:none; color:inherit;">
+                        <div class="movie-card">
+                            <div class="movie-poster">
+                                <img src="<%= movie.image %>" alt="<%= movie.title %>">
+                                <span class="movie-badge <%= movie.watched ? 'badge-watched' : 'badge-not-watched' %>">
+                                    <%= movie.watched ? 'Watched' : 'Not Watched' %>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title"><%= movie.title %></h3>
+                                <p class="movie-meta"><%= movie.genre %> • <%= movie.year %></p>
+                                <div class="movie-rating">
+                                    <span class="rating-circle"><%= movie.rating %></span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <% }); %>
+                <% } %>
             </div>
+
+            <% if (totalPages > 1) { %>
+            <nav class="pagination" aria-label="Movies pagination">
+                <% if (currentPage > 1) { %>
+                <a href="<%= moviesPageUrl(currentPage - 1) %>" class="hero-btn secondary-btn pagination-btn">Previous</a>
+                <% } %>
+                <span class="pagination-info">Page <%= currentPage %> of <%= totalPages %></span>
+                <% if (currentPage < totalPages) { %>
+                <a href="<%= moviesPageUrl(currentPage + 1) %>" class="hero-btn primary-btn pagination-btn">Next</a>
+                <% } %>
+            </nav>
+            <% } %>
         </div>
-        <!-- /movies-main -->
     </section>
 
 <%- include('partials/footer') %>

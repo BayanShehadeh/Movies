@@ -71,17 +71,17 @@
   },
   {
     "id": 1781173916935,
-    "title": "Wednesday Season 2",
+    "title": "Wednesday Season",
     "genre": "drama",
-    "year": 2025,
-    "rating": 6,
+    "year": 2026,
+    "rating": 8,
     "description": "The return of Wednesday Addams in a new and mysterious adventure at Nevermore Academy, where she faces new challenges and darker mysteries following the events of the first season.",
-    "watched": true,
+    "watched": false,
     "image": "https://i.pinimg.com/736x/15/fd/da/15fdda12927fec141a73392fcea494f4.jpg"
   },
   {
     "id": 1781174748855,
-    "title": "MALEFICENT",
+    "title": "ab3",
     "genre": "action",
     "year": 2014,
     "rating": 7,
@@ -97,14 +97,14 @@
     "rating": 8.5,
     "description": "Elliot, a brilliant but highly unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global dominance when he is recruited by an underground anarchist hacktivist group",
     "watched": true,
-    "image": "https://i.pinimg.com/736x/76/5a/af/765aaf3c072c02e9c73171c9dfda757b.jpg"
+    "image": "https://placehold.co/300x450/png?text=MR.ROBOThttps://i.pinimg.com/736x/76/5a/af/765aaf3c072c02e9c73171c9dfda757b.jpg"
   },
   {
     "id": 1781175842149,
-    "title": "JOKER",
-    "genre": "action",
+    "title": "xx",
+    "genre": "drama",
     "year": 2019,
-    "rating": 8.4,
+    "rating": 8,
     "description": "In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral of revolution and bloody crime, bringing him face-to-face with his alter-ego: the Joker",
     "watched": true,
     "image": "https://i.pinimg.com/1200x/28/bd/4a/28bd4a1ade748769a5e6acd3cfc16a7d.jpg"
@@ -114,9 +114,310 @@
     "title": "WALLE 2",
     "genre": "sci-fi",
     "year": 2026,
-    "rating": 6,
+    "rating": 8,
     "description": "Years after returning to Earth, WALL-E and EVE embark on a new mission to protect the reviving green nature of the planet, facing new challenges to ensure a greener tomorrow for humanity",
-    "watched": false,
+    "watched": true,
     "image": "https://i.pinimg.com/736x/ac/9e/f0/ac9ef0318fbca834f24684da96f21a4f.jpg"
+  },
+  {
+    "id": 1781354292297,
+    "title": "Abc",
+    "genre": "action",
+    "year": 2000,
+    "rating": 10,
+    "description": "nmmmmmmmmmmmm",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/8e/24/da/8e24da8bedae56ab45d0a96a69fd863c.jpg"
+  },
+  {
+    "id": 1781354300001,
+    "title": "Mad Max: Fury Road",
+    "genre": "action",
+    "year": 2015,
+    "rating": 8.9,
+    "description": "In a post-apocalyptic wasteland, Max joins forces with Furiosa to escape a tyrannical warlord and lead a daring convoy across the desert in a relentless fight for freedom and survival.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Mad%20Max%20Fury%20Road"
+  },
+  {
+    "id": 1781354301002,
+    "title": "John Wick",
+    "genre": "action",
+    "year": 2014,
+    "rating": 7.8,
+    "description": "After the senseless killing of his beloved dog, retired hitman John Wick returns to the criminal underworld he left behind, unleashing a precise and brutal campaign of revenge against those who wronged him.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=John%20Wick"
+  },
+  {
+    "id": 1781354302003,
+    "title": "Die Hard",
+    "genre": "action",
+    "year": 1988,
+    "rating": 8.2,
+    "description": "New York cop John McClane finds himself trapped in a Los Angeles skyscraper during a Christmas Eve terrorist takeover, forcing him to outwit and outfight the criminals with nothing but his wits and courage.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Die%20Hard"
+  },
+  {
+    "id": 1781354303004,
+    "title": "Mission: Impossible",
+    "genre": "action",
+    "year": 1996,
+    "rating": 7.5,
+    "description": "Framed for the murder of his team, IMF agent Ethan Hunt must clear his name by infiltrating a dangerous conspiracy, completing impossible missions, and proving his loyalty under constant threat of betrayal.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Mission%20Impossible"
+  },
+  {
+    "id": 1781354304005,
+    "title": "Gladiator",
+    "genre": "action",
+    "year": 2000,
+    "rating": 8.5,
+    "description": "Betrayed by a corrupt emperor who murdered his family, Roman general Maximus is forced into slavery and rises through the gladiatorial arena to seek justice and restore honor to Rome.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Gladiator"
+  },
+  {
+    "id": 1781354305006,
+    "title": "The Matrix",
+    "genre": "action",
+    "year": 1999,
+    "rating": 8.7,
+    "description": "Computer hacker Neo discovers that reality is an elaborate simulation controlled by machines, and he must choose between comfortable ignorance and a dangerous rebellion to free humanity from digital enslavement.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=The%20Matrix"
+  },
+  {
+    "id": 1781354306007,
+    "title": "Top Gun: Maverick",
+    "genre": "action",
+    "year": 2022,
+    "rating": 8.3,
+    "description": "Decades after his legendary service, Pete \"Maverick\" Mitchell returns to train a new generation of elite pilots for a near-impossible mission that will test their skill, loyalty, and willingness to sacrifice everything.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Top%20Gun%20Maverick"
+  },
+  {
+    "id": 1781354307008,
+    "title": "Black Panther",
+    "genre": "action",
+    "year": 2018,
+    "rating": 7.9,
+    "description": "After the death of his father, T'Challa returns to the hidden African nation of Wakanda to claim the throne and defend his people from a powerful enemy who threatens to expose the kingdom's secrets to the world.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Black%20Panther"
+  },
+  {
+    "id": 1781354308009,
+    "title": "Speed",
+    "genre": "action",
+    "year": 1994,
+    "rating": 7.2,
+    "description": "A young cop must keep a city bus above fifty miles per hour or a bomb planted by a vengeful criminal will detonate, turning an ordinary commute into a high-stakes race against time through Los Angeles.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Speed"
+  },
+  {
+    "id": 1781354309010,
+    "title": "Casino Royale",
+    "genre": "action",
+    "year": 2006,
+    "rating": 8,
+    "description": "Freshly granted his license to kill, James Bond enters a high-stakes poker game in Montenegro to bankrupt a terrorist financier, uncovering a web of deception that tests his discipline, heart, and resolve.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Casino%20Royale"
+  },
+  {
+    "id": 1781354310011,
+    "title": "The Shawshank Redemption",
+    "genre": "drama",
+    "year": 1994,
+    "rating": 9.3,
+    "description": "Wrongfully convicted of murder, banker Andy Dufresne spends decades in Shawshank Prison, where his quiet resilience and friendship with fellow inmate Red reveal the enduring power of hope in the darkest places.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Shawshank%20Redemption"
+  },
+  {
+    "id": 1781354311012,
+    "title": "Forrest Gump",
+    "genre": "drama",
+    "year": 1994,
+    "rating": 8.8,
+    "description": "With a kind heart and simple wisdom, Forrest Gump accidentally influences major events in American history while searching for his childhood love, proving that destiny often arrives in the most unexpected ways.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Forrest%20Gump"
+  },
+  {
+    "id": 1781354312013,
+    "title": "The Green Mile",
+    "genre": "drama",
+    "year": 1999,
+    "rating": 8.6,
+    "description": "A death row prison guard in the 1930s encounters an inmate with a miraculous gift, forcing him to confront questions of justice, mercy, and the cruelty hidden within a system meant to punish the guilty.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=The%20Green%20Mile"
+  },
+  {
+    "id": 1781354313014,
+    "title": "A Beautiful Mind",
+    "genre": "drama",
+    "year": 2001,
+    "rating": 8.2,
+    "description": "Brilliant mathematician John Nash makes groundbreaking contributions to game theory while battling paranoid schizophrenia, struggling to distinguish delusion from reality and hold on to the love that anchors his life.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=A%20Beautiful%20Mind"
+  },
+  {
+    "id": 1781354314015,
+    "title": "Whiplash",
+    "genre": "drama",
+    "year": 2014,
+    "rating": 8.5,
+    "description": "Ambitious jazz drummer Andrew Neiman pushes himself to the breaking point under the brutal mentorship of conductor Terence Fletcher, discovering how far he is willing to go in pursuit of greatness.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Whiplash"
+  },
+  {
+    "id": 1781354315016,
+    "title": "Parasite",
+    "genre": "drama",
+    "year": 2019,
+    "rating": 8.6,
+    "description": "The impoverished Kim family slowly infiltrates the household of a wealthy couple through deception and clever improvisation, until a sudden revelation exposes the fragile boundary between privilege and desperation.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Parasite"
+  },
+  {
+    "id": 1781354316017,
+    "title": "Marriage Story",
+    "genre": "drama",
+    "year": 2019,
+    "rating": 7.9,
+    "description": "A theater director and his actress wife navigate a painful cross-country divorce, fighting to protect their son while confronting the love, resentment, and compromise that once held their marriage together.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Marriage%20Story"
+  },
+  {
+    "id": 1781354317018,
+    "title": "The Pursuit of Happyness",
+    "genre": "drama",
+    "year": 2006,
+    "rating": 8,
+    "description": "Facing homelessness while raising his young son, struggling salesman Chris Gardner refuses to surrender his dream of building a better life, turning relentless hardship into a testament of perseverance and fatherly devotion.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Pursuit%20of%20Happyness"
+  },
+  {
+    "id": 1781354318019,
+    "title": "Room",
+    "genre": "drama",
+    "year": 2015,
+    "rating": 8.1,
+    "description": "Held captive in a small shed for years, a young mother and her five-year-old son create a world of imagination within four walls until a daring escape forces them to confront the vast and frightening freedom outside.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Room"
+  },
+  {
+    "id": 1781354319020,
+    "title": "Moonlight",
+    "genre": "drama",
+    "year": 2016,
+    "rating": 7.8,
+    "description": "Told across three defining chapters of his life, a young Black man in Miami struggles with identity, vulnerability, and acceptance while searching for connection in a world that often refuses to see him.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Moonlight"
+  },
+  {
+    "id": 1781354320021,
+    "title": "Blade Runner 2049",
+    "genre": "sci-fi",
+    "year": 2017,
+    "rating": 8,
+    "description": "Young blade runner K uncovers a long-buried secret that could plunge what remains of society into chaos, leading him on a quest to find former officer Rick Deckard and unlock the truth about artificial life.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Blade%20Runner%202049"
+  },
+  {
+    "id": 1781354321022,
+    "title": "Arrival",
+    "genre": "sci-fi",
+    "year": 2016,
+    "rating": 7.9,
+    "description": "When mysterious alien spacecraft arrive on Earth, a linguist is recruited to communicate with the visitors, discovering that language itself may hold the key to humanity's survival and her own deeply personal fate.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Arrival"
+  },
+  {
+    "id": 1781354322023,
+    "title": "Ex Machina",
+    "genre": "sci-fi",
+    "year": 2014,
+    "rating": 7.7,
+    "description": "A young programmer is invited to administer a Turing test to an advanced artificial intelligence housed in a remote research facility, only to realize that he may be the one truly being evaluated.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Ex%20Machina"
+  },
+  {
+    "id": 1781354323024,
+    "title": "The Martian",
+    "genre": "sci-fi",
+    "year": 2015,
+    "rating": 8,
+    "description": "Stranded alone on Mars after a failed mission, astronaut Mark Watney uses science, humor, and sheer determination to survive harsh conditions while NASA races against time to bring him home.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=The%20Martian"
+  },
+  {
+    "id": 1781354325026,
+    "title": "Gravity",
+    "genre": "sci-fi",
+    "year": 2013,
+    "rating": 7.7,
+    "description": "After a catastrophic accident during a routine spacewalk, a medical engineer and an experienced astronaut are cast adrift in orbit, fighting isolation and dwindling oxygen in a desperate attempt to return to Earth.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Gravity"
+  },
+  {
+    "id": 1781354326027,
+    "title": "Inception",
+    "genre": "sci-fi",
+    "year": 2010,
+    "rating": 8.8,
+    "description": "A skilled thief who steals secrets through shared dreaming is offered a chance at redemption if he can implant an idea deep within a target's subconscious, plunging his team into layered realities where nothing is certain.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=Inception"
+  },
+  {
+    "id": 1781354327028,
+    "title": "Edge of Tomorrow",
+    "genre": "sci-fi",
+    "year": 2014,
+    "rating": 7.9,
+    "description": "Caught in a time loop during a brutal war against alien invaders, a cowardly soldier relives the same deadly battle again and again, gradually transforming into humanity's unlikely last hope for victory.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Edge%20of%20Tomorrow"
+  },
+  {
+    "id": 1781354328029,
+    "title": "District 9",
+    "genre": "sci-fi",
+    "year": 2009,
+    "rating": 7.8,
+    "description": "When extraterrestrial refugees are confined to a segregated slum in Johannesburg, a bureaucrat exposed to alien biotechnology begins a shocking transformation that forces him to question prejudice, power, and what it means to be human.",
+    "watched": true,
+    "image": "https://placehold.co/300x450/png?text=District%209"
+  },
+  {
+    "id": 1781354329030,
+    "title": "Avatar",
+    "genre": "sci-fi",
+    "year": 2009,
+    "rating": 7.5,
+    "description": "A paraplegic Marine is sent to the lush moon Pandora, where he inhabits an alien body and becomes torn between completing his mission and protecting the indigenous Na'vi people from corporate destruction.",
+    "watched": false,
+    "image": "https://placehold.co/300x450/png?text=Avatar"
   }
 ]
+

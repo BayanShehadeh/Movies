@@ -1,4 +1,4 @@
-<%- include('partials/header', { title: 'Movie Details' }) %>
+<%- include('partials/header', { title: movie.title }) %>
 <%- include('partials/navbar', { page: 'movies' }) %>
 
     <!-- Movie Details -->
@@ -6,54 +6,51 @@
         <div class="movie-details-container">
             <div class="movie-poster">
                 <img
-                    id="movieImage"
-                    src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
-                    alt="Oppenheimer Poster"
+                    src="<%= movie.image %>"
+                    alt="<%= movie.title %> Poster"
                 >
             </div>
             <div class="movie-details-content">
                 <div class="movie-top-info">
-                    <h1 class="movie-title" id="movieTitle"> Oppenheimer </h1>
+                    <h1 class="movie-title"><%= movie.title %></h1>
                     <div class="movie-meta">
-                        <span class="movie-year" id="movieYear">
-                            2023
-                        </span>
+                        <span class="movie-year"><%= movie.year %></span>
                         <span class="dot"></span>
-                        <span class="movie-genre" id="movieGenre">
-                            Biography, Drama, History
-                        </span>
+                        <span class="movie-genre"><%= movie.genre %></span>
                         <span class="dot"></span>
-                        <span class="movie-rating" id="movieRating">
-                            ⭐⭐⭐ 8.6/10
-                        </span>
+                        <span class="movie-rating">⭐ <%= movie.rating %>/10</span>
                     </div>
                 </div>
 
                 <div class="movie-extra-info">
                     <div class="info-row">
                         <span class="info-label">Status</span>
-                        <span class="info-value watched-text" id="movieStatusText">
-                            Watched
+                        <span class="info-value <%= movie.watched ? 'watched-text' : '' %>">
+                            <%= movie.watched ? 'Watched' : 'Not Watched' %>
                         </span>
                     </div>
                 </div>
 
                 <!-- Buttons -->
                 <div class="movie-actions">
-                    <a href="#" class="btn btn-edit" id="editMovieBtn">Edit Movie</a>
-                    <button class="btn btn-status" id="toggleStatusBtn">Mark as Not Watched</button>
-                    <button class="btn btn-delete" id="deleteBtn">Delete Movie</button>
+                    <a href="/movies/edit/<%= movie.id %>" class="btn btn-edit">Edit Movie</a>
+                    <form method="POST" action="/movies/toggle-status/<%= movie.id %>" class="toggle-status-form">
+                        <button type="submit" class="btn btn-status">
+                            <%= movie.watched ? 'Mark as Not Watched' : 'Mark as Watched' %>
+                        </button>
+                    </form>
+                    <button type="button" class="btn btn-delete" id="deleteBtn">Delete Movie</button>
                 </div>
 
                 <div class="description-box">
                     <h3>Description</h3>
-                    <p class="movie-description" id="movieDescription">
-                        A dramatization of the life story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb.
-                    </p>
+                    <p class="movie-description"><%= movie.description %></p>
                 </div>
             </div>
         </div>
     </section>
+
+    <form id="deleteMovieForm" action="/movies/delete/<%= movie.id %>" method="POST" hidden></form>
 
     <!-- Delete Confirmation Modal -->
     <div class="modal-overlay" id="deleteModal">
@@ -64,11 +61,11 @@
             <h3 class="modal-title">Delete Movie?</h3>
             <p class="modal-message">This action cannot be undone. The movie will be permanently deleted.</p>
             <div class="modal-actions">
-                <button class="hero-btn delete-btn modal-done-btn" id="confirmDeleteBtn">
+                <button type="button" class="hero-btn delete-btn modal-done-btn" id="confirmDeleteBtn">
                     <i class="ri-delete-bin-line"></i>
                     Yes, Delete
                 </button>
-                <button class="hero-btn secondary-btn modal-done-btn" id="cancelDeleteBtn">
+                <button type="button" class="hero-btn secondary-btn modal-done-btn" id="cancelDeleteBtn">
                     Cancel
                 </button>
             </div>

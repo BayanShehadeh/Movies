@@ -403,12 +403,14 @@
     }
     .pagination {
         margin-top: 30px;
-        gap: 6px;
+        gap: 10px;
     }
-    .page-arrow,
-    .page-num {
-        width: 34px;
-        height: 34px;
+    .pagination-btn {
+        min-width: 110px;
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+    .pagination-info {
         font-size: 0.85rem;
     }
 }
@@ -490,14 +492,15 @@
     }
     .pagination {
         margin-top: 24px;
-        gap: 5px;
+        gap: 8px;
     }
-    .page-arrow,
-    .page-num {
-        width: 30px;
-        height: 30px;
+    .pagination-btn {
+        min-width: 100px;
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+    .pagination-info {
         font-size: 0.8rem;
-        border-radius: 6px;
     }
 }
 @media (max-width: 360px) {

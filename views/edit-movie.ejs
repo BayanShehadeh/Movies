@@ -1,19 +1,29 @@
 <%- include('partials/header', { title: 'Edit Movie' }) %>
 <%- include('partials/navbar', { page: 'movies' }) %>
 
+<%
+const f = typeof form !== 'undefined' ? form : {};
+const errs = typeof errors !== 'undefined' ? errors : {};
+%>
+
     <!-- Edit Movie Section -->
     <section class="form-section container">
         <div class="form-page-header">
             <i class="ri-edit-line"></i>
             <h1>Edit Movie</h1>
         </div>
-        <!-- Form Card -->
-        <form class="form-card" id="editMovieForm">
-            <!-- Hidden ID -->
-            <input type="hidden" name="id" value="">
+
+        <% if (formAlert) { %>
+        <div class="form-alert form-alert-error" role="alert">
+            <i class="ri-error-warning-line"></i>
+            <span><%= formAlert %></span>
+        </div>
+        <% } %>
+
+        <form class="form-card" id="editMovieForm" action="/movies/edit/<%= movie.id %>" method="POST">
+            <input type="hidden" name="id" value="<%= movie.id %>">
             <!-- Row 1 : Title | Status -->
             <div class="form-row">
-                <!-- Title -->
                 <div class="form-group">
                     <label class="form-label">
                         Title <span class="required">*</span>
@@ -23,19 +33,18 @@
                         class="form-input"
                         name="title"
                         placeholder="Movie title"
-                        required
+                        value="<%= f.title || '' %>"
                     >
-                    <span class="form-error"></span>
+                    <span class="form-error"><%= errs.title || '' %></span>
                 </div>
-                <!-- Status -->
                 <div class="form-group">
                     <label class="form-label">
                         Status <span class="required">*</span>
                     </label>
                     <div class="select-wrapper">
                         <select class="form-input form-select" name="status">
-                            <option value="Watched">Watched</option>
-                            <option value="Not Watched">Not Watched</option>
+                            <option value="Watched" <%= f.status === 'Watched' ? 'selected' : '' %>>Watched</option>
+                            <option value="Not Watched" <%= f.status === 'Not Watched' ? 'selected' : '' %>>Not Watched</option>
                         </select>
                         <i class="ri-arrow-down-s-line select-arrow"></i>
                     </div>
@@ -43,21 +52,21 @@
             </div>
             <!-- Row 2 : Genre | Poster URL -->
             <div class="form-row">
-                <!-- Genre -->
                 <div class="form-group">
                     <label class="form-label">
                         Genre <span class="required">*</span>
                     </label>
                     <div class="select-wrapper">
                         <select class="form-input form-select" name="genre">
-                            <option value="drama">Drama</option>
-                            <option value="action">Action</option>
-                            <option value="sci-fi">Sci-Fi</option>
+                            <option value="" <%= !f.genre ? 'selected' : '' %>>Select genre</option>
+                            <option value="drama" <%= f.genre === 'drama' ? 'selected' : '' %>>Drama</option>
+                            <option value="action" <%= f.genre === 'action' ? 'selected' : '' %>>Action</option>
+                            <option value="sci-fi" <%= f.genre === 'sci-fi' ? 'selected' : '' %>>Sci-Fi</option>
                         </select>
                         <i class="ri-arrow-down-s-line select-arrow"></i>
                     </div>
+                    <span class="form-error"><%= errs.genre || '' %></span>
                 </div>
-                <!-- Poster URL -->
                 <div class="form-group">
                     <label class="form-label">Poster URL</label>
                     <input
@@ -65,12 +74,12 @@
                         class="form-input"
                         name="posterUrl"
                         placeholder="Poster image URL"
+                        value="<%= f.posterUrl || '' %>"
                     >
                 </div>
             </div>
             <!-- Row 3 : Year | Description -->
             <div class="form-row">
-                <!-- Year -->
                 <div class="form-group">
                     <label class="form-label">
                         Year <span class="required">*</span>
@@ -80,11 +89,10 @@
                         class="form-input"
                         name="year"
                         placeholder="2024"
-                        required
+                        value="<%= f.year || '' %>"
                     >
-                    <span class="form-error"></span>
+                    <span class="form-error"><%= errs.year || '' %></span>
                 </div>
-                <!-- Description -->
                 <div class="form-group">
                     <label class="form-label">Description</label>
                     <textarea
@@ -92,10 +100,10 @@
                         name="description"
                         maxlength="300"
                         placeholder="Movie description..."
-                    ></textarea>
+                    ><%= f.description || '' %></textarea>
                     <div class="textarea-footer">
-                        <span class="form-error"></span>
-                        <span class="char-counter">0 / 300</span>
+                        <span class="form-error"><%= errs.description || '' %></span>
+                        <span class="char-counter"><%= (f.description || '').length %> / 300</span>
                     </div>
                 </div>
             </div>
@@ -103,17 +111,16 @@
             <div class="form-row">
                 <div class="form-group">
                     <label class="form-label">
-                        Rating (1-10)
+                        Rating (0-10)
                     </label>
                     <div class="rating-input-wrapper">
                         <input
                             type="number"
-                            min="1"
-                            max="10"
                             step="0.1"
                             class="form-input"
                             name="rating"
                             placeholder="Enter rating"
+                            value="<%= f.rating !== undefined && f.rating !== '' ? f.rating : '' %>"
                         >
                         <div class="star-icons">
                             <i class="ri-star-line star-icon" data-value="1"></i>
@@ -123,22 +130,19 @@
                             <i class="ri-star-line star-icon" data-value="5"></i>
                         </div>
                     </div>
-                    <span class="form-error"></span>
+                    <span class="form-error"><%= errs.rating || '' %></span>
                 </div>
             </div>
             <!-- Actions -->
             <div class="form-actions">
-                <!-- Save -->
                 <button type="submit" class="hero-btn primary-btn">
                     <i class="ri-save-line"></i>
                     Update Movie
                 </button>
-                <!-- Cancel -->
-                <a href="/movies" class="hero-btn secondary-btn">
+                <a href="/movies/<%= movie.id %>" class="hero-btn secondary-btn">
                     <i class="ri-arrow-left-line"></i>
                     Cancel
                 </a>
-                <!-- Delete -->
                 <button type="button" class="hero-btn delete-btn" id="deleteBtnEdit">
                     <i class="ri-delete-bin-line"></i>
                     Delete Movie
@@ -147,20 +151,22 @@
         </form>
     </section>
 
-    <!-- Success Modal -->
-    <div class="modal-overlay" id="successModal">
+    <form id="deleteMovieForm" action="/movies/delete/<%= movie.id %>" method="POST" hidden></form>
+
+    <!-- Save Confirmation Modal -->
+    <div class="modal-overlay" id="saveModal">
         <div class="modal-box">
             <div class="modal-icon">
-                <i class="ri-checkbox-circle-line"></i>
+                <i class="ri-save-line"></i>
             </div>
-            <h3 class="modal-title">Movie Updated!</h3>
-            <p class="modal-message">The movie details have been saved successfully.</p>
+            <h3 class="modal-title">Save Changes?</h3>
+            <p class="modal-message">Your updates will be saved to the movie watchlist.</p>
             <div class="modal-actions">
-                <button class="hero-btn primary-btn modal-done-btn" id="modalDoneBtn">
+                <button type="button" class="hero-btn primary-btn modal-done-btn" id="confirmSaveBtn">
                     <i class="ri-check-line"></i>
-                    Done
+                    Yes, Save
                 </button>
-                <button class="hero-btn secondary-btn modal-done-btn" id="modalCancelBtn">
+                <button type="button" class="hero-btn secondary-btn modal-done-btn" id="cancelSaveBtn">
                     Cancel
                 </button>
             </div>
@@ -176,11 +182,11 @@
             <h3 class="modal-title">Delete Movie?</h3>
             <p class="modal-message">This action cannot be undone. The movie will be permanently deleted.</p>
             <div class="modal-actions">
-                <button class="hero-btn delete-btn modal-done-btn" id="confirmDeleteBtn">
+                <button type="button" class="hero-btn delete-btn modal-done-btn" id="confirmDeleteBtn">
                     <i class="ri-delete-bin-line"></i>
                     Yes, Delete
                 </button>
-                <button class="hero-btn secondary-btn modal-done-btn" id="cancelDeleteBtn">
+                <button type="button" class="hero-btn secondary-btn modal-done-btn" id="cancelDeleteBtn">
                     Cancel
                 </button>
             </div>
