@@ -377,8 +377,14 @@ app.post('/add-movie', (req, res) => {
         });
     }
 
-    const { status, posterUrl } = req.body;
     const movies = readMovies();
+    const isDuplicate = movies.some(m => m.title.toLowerCase() === validation.title.toLowerCase());
+    if (isDuplicate) {
+        req.flash('error', 'This movie already exists in your watchlist!');
+        return renderAddForm(res, { form: req.body, formAlert: 'Movie already exists' });
+    }
+
+    const { status, posterUrl } = req.body;
     const newMovie = {
         id: Date.now(),
         title: validation.title,

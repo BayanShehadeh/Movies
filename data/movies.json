@@ -106,12 +106,12 @@
     "year": 2019,
     "rating": 8,
     "description": "In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral of revolution and bloody crime, bringing him face-to-face with his alter-ego: the Joker",
-    "watched": true,
+    "watched": false,
     "image": "https://i.pinimg.com/1200x/28/bd/4a/28bd4a1ade748769a5e6acd3cfc16a7d.jpg"
   },
   {
     "id": 1781176262144,
-    "title": "WALLE 2",
+    "title": "WALLE 4",
     "genre": "sci-fi",
     "year": 2026,
     "rating": 8,
@@ -291,7 +291,7 @@
   },
   {
     "id": 1781354316017,
-    "title": "Marriage Story",
+    "title": "Marriage Storry",
     "genre": "drama",
     "year": 2019,
     "rating": 7.9,
@@ -338,16 +338,6 @@
     "description": "Young blade runner K uncovers a long-buried secret that could plunge what remains of society into chaos, leading him on a quest to find former officer Rick Deckard and unlock the truth about artificial life.",
     "watched": true,
     "image": "https://placehold.co/300x450/png?text=Blade%20Runner%202049"
-  },
-  {
-    "id": 1781354321022,
-    "title": "Arrival",
-    "genre": "sci-fi",
-    "year": 2016,
-    "rating": 7.9,
-    "description": "When mysterious alien spacecraft arrive on Earth, a linguist is recruited to communicate with the visitors, discovering that language itself may hold the key to humanity's survival and her own deeply personal fate.",
-    "watched": false,
-    "image": "https://placehold.co/300x450/png?text=Arrival"
   },
   {
     "id": 1781354322023,
@@ -418,6 +408,135 @@
     "description": "A paraplegic Marine is sent to the lush moon Pandora, where he inhabits an alien body and becomes torn between completing his mission and protecting the indigenous Na'vi people from corporate destruction.",
     "watched": false,
     "image": "https://placehold.co/300x450/png?text=Avatar"
+  },
+  {
+    "id": 1781520480902,
+    "title": "Wednesday Season",
+    "genre": "sci-fi",
+    "year": 2013,
+    "rating": 6,
+    "description": "nice movei",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/15/fd/da/15fdda12927fec141a73392fcea494f4.jpg"
+  },
+  {
+    "id": 1781520567482,
+    "title": "nn",
+    "genre": "drama",
+    "year": 2019,
+    "rating": 6,
+    "description": "mm",
+    "watched": true,
+    "image": "https://i.pinimg.com/1200x/44/8a/1a/448a1a7e20ccf078f775dd0f7e5a4f91.jpg"
+  },
+  {
+    "id": 1781520787926,
+    "title": "mm",
+    "genre": "action",
+    "year": 1900,
+    "rating": 8,
+    "description": "mm",
+    "watched": true,
+    "image": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+  },
+  {
+    "id": 1781523000001,
+    "title": "Avengers: Endgame",
+    "genre": "action",
+    "year": 2019,
+    "rating": 8.4,
+    "description": "After Thanos wipes out half of all life, the surviving Avengers reunite for one final mission to undo the snap and restore the universe in an epic battle for the fate of humanity.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/79/90/57/7990570cd4d6bbfafc9553767d43a027.jpg"
+  },
+  {
+    "id": 1781523000002,
+    "title": "Spider-Man: No Way Home",
+    "genre": "action",
+    "year": 2021,
+    "rating": 8.2,
+    "description": "When Peter Parker asks Doctor Strange to make the world forget his identity, a botched spell tears open the multiverse and unleashes iconic villains from across Spider-Man history.",
+    "watched": false,
+    "image": "https://i.pinimg.com/736x/17/7d/13/177d13f6c85aa600df3c774ad1cc5116.jpg"
+  },
+  {
+    "id": 1781523000003,
+    "title": "Terminator 2: Judgment Day",
+    "genre": "action",
+    "year": 1991,
+    "rating": 8.6,
+    "description": "A reprogrammed Terminator is sent back to protect young John Connor from a shape-shifting T-1000 assassin in a relentless race to prevent nuclear apocalypse.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/7d/37/91/7d37914849db485a2740c09303daced6.jpg"
+  },
+  {
+    "id": 1781523000004,
+    "title": "The Godfather",
+    "genre": "drama",
+    "year": 1972,
+    "rating": 9.2,
+    "description": "The aging patriarch of an organized crime dynasty transfers control of his empire to his reluctant son Michael, who is drawn into a world of power, loyalty, and brutal consequence.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/88/e4/f7/88e4f700e9f9c72453743dbc3f8e4621.jpg"
+  },
+  {
+    "id": 1781523000005,
+    "title": "Titanic",
+    "genre": "drama",
+    "year": 1997,
+    "rating": 7.9,
+    "description": "A young aristocrat falls in love with a poor artist aboard the luxurious RMS Titanic, but their romance is doomed when the ship strikes an iceberg on its maiden voyage.",
+    "watched": false,
+    "image": "https://i.pinimg.com/736x/cd/11/3c/cd113c88568d3b583442fef139f9c95a.jpg"
+  },
+  {
+    "id": 1781523000006,
+    "title": "Fight Club",
+    "genre": "drama",
+    "year": 1999,
+    "rating": 8.8,
+    "description": "An insomniac office worker and a charismatic soap salesman form an underground fight club that spirals into a violent anti-consumerist movement with shocking consequences.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/4c/b8/a3/4cb8a38f30a197fdad64302ebaac6c7d.jpg"
+  },
+  {
+    "id": 1781523000007,
+    "title": "Dune",
+    "genre": "sci-fi",
+    "year": 2021,
+    "rating": 8,
+    "description": "Paul Atreides travels to the desert planet Arrakis with his noble family, where he must survive betrayal and unlock a destiny that could change the galaxy forever.",
+    "watched": false,
+    "image": "https://i.pinimg.com/736x/88/02/bf/8802bf2ce412e5be2a77197452eb02e8.jpg"
+  },
+  {
+    "id": 1781523000008,
+    "title": "Star Wars: A New Hope",
+    "genre": "sci-fi",
+    "year": 1977,
+    "rating": 8.6,
+    "description": "Farm boy Luke Skywalker joins forces with a Jedi knight, a smuggler, and a princess to rescue the galaxy from the Empire and destroy the terrifying Death Star.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/f3/7e/71/f37e71396d15aa5ef1b79951d8588ae3.jpg"
+  },
+  {
+    "id": 1781523000009,
+    "title": "Back to the Future",
+    "genre": "sci-fi",
+    "year": 1985,
+    "rating": 8.5,
+    "description": "Teenager Marty McFly is accidentally sent to 1955 in a time-traveling DeLorean and must ensure his parents fall in love before he can return to the present.",
+    "watched": true,
+    "image": "https://i.pinimg.com/736x/b5/e9/42/b5e9423502781b071305849febb624f1.jpg"
+  },
+  {
+    "id": 1781523000010,
+    "title": "Alien",
+    "genre": "sci-fi",
+    "year": 1979,
+    "rating": 8.5,
+    "description": "The crew of the commercial starship Nostromo encounters a deadly extraterrestrial organism after investigating a mysterious distress signal on a remote planet.",
+    "watched": false,
+    "image": "https://i.pinimg.com/736x/f6/5a/55/f65a5597039ca6cecaba87309c6a0826.jpg"
   }
 ]
-

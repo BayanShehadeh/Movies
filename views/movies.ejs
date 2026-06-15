@@ -16,8 +16,9 @@ function moviesPageUrl(pageNum) {
     <!--  sidebar (filters) -->
     <section class="movies-section container">
         <aside class="movies-sidebar">
-            <h2 class="sidebar-title">Filters</h2>
+            <h2 class="sidebar-title" id="sidebarToggle" role="button" tabindex="0" aria-expanded="false">Filters</h2>
 
+            <div class="sidebar-body">
             <form action="/movies" method="GET" id="moviesFilterForm">
                 <!-- ── Search Filter ──── -->
                 <div class="filter-group">
@@ -95,6 +96,7 @@ function moviesPageUrl(pageNum) {
             </form>
 
             <button type="button" class="clear-filters-btn" id="clearFiltersBtn">Clear Filters</button>
+            </div>
         </aside>
 
         <!-- MAIN CONTENT -->

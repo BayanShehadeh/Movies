@@ -49,6 +49,46 @@ if (clearFiltersBtn) {
     });
 }
 
+// Navbar hamburger toggle (mobile/tablet)
+const navbar = document.querySelector(".navbar");
+const navToggle = document.querySelector(".nav-toggle");
+if (navbar && navToggle) {
+    navToggle.addEventListener("click", () => {
+        const isOpen = navbar.classList.toggle("nav-open");
+        navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+    document.addEventListener("click", (e) => {
+        if (!navbar.contains(e.target)) {
+            navbar.classList.remove("nav-open");
+            navToggle.setAttribute("aria-expanded", "false");
+        }
+    });
+}
+
+// Movies sidebar accordion (mobile)
+const moviesSidebar = document.querySelector(".movies-sidebar");
+const sidebarToggle = document.getElementById("sidebarToggle");
+if (moviesSidebar && sidebarToggle) {
+    const toggleSidebar = () => {
+        if (window.innerWidth > 768) return;
+        const isOpen = moviesSidebar.classList.toggle("open");
+        sidebarToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    };
+    sidebarToggle.addEventListener("click", toggleSidebar);
+    sidebarToggle.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            toggleSidebar();
+        }
+    });
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) {
+            moviesSidebar.classList.remove("open");
+            sidebarToggle.setAttribute("aria-expanded", "false");
+        }
+    });
+}
+
 // Add Movie Page — character counter & star rating UI
 const addMovieForm = document.getElementById("addMovieForm");
 if (addMovieForm) {
